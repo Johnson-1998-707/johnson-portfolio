@@ -1,0 +1,233 @@
+[
+  {
+    "columns": [
+      "source",
+      "rows",
+      "unique_keys"
+    ],
+    "rows": [
+      [
+        "listing",
+        3792,
+        3792
+      ],
+      [
+        "rating",
+        3792,
+        3792
+      ]
+    ]
+  },
+  {
+    "columns": [
+      "joined_rows"
+    ],
+    "rows": [
+      [
+        3792
+      ]
+    ]
+  },
+  {
+    "columns": [
+      "unmatched_listings"
+    ],
+    "rows": [
+      [
+        0
+      ]
+    ]
+  },
+  {
+    "columns": [
+      "unmatched_ratings"
+    ],
+    "rows": [
+      [
+        0
+      ]
+    ]
+  },
+  {
+    "columns": [
+      "model",
+      "listing_count",
+      "priced_count",
+      "avg_listed_price"
+    ],
+    "rows": [
+      [
+        "Pilot Sport",
+        17,
+        17,
+        41747.35
+      ],
+      [
+        "Pilot EX-L",
+        13,
+        13,
+        42285.0
+      ],
+      [
+        "CR-V EX-L",
+        12,
+        12,
+        36536.67
+      ],
+      [
+        "CR-V Hybrid Sport Touring",
+        12,
+        12,
+        40510.0
+      ],
+      [
+        "CR-V Hybrid Sport",
+        10,
+        10,
+        34472.0
+      ]
+    ]
+  },
+  {
+    "columns": [
+      "total_listings",
+      "awd_listings",
+      "awd_percent"
+    ],
+    "rows": [
+      [
+        3792,
+        1851,
+        48.81
+      ]
+    ]
+  },
+  {
+    "columns": [
+      "fuel_group",
+      "listing_count"
+    ],
+    "rows": [
+      [
+        "Gasoline",
+        3295
+      ],
+      [
+        "Hybrid",
+        490
+      ],
+      [
+        "Unknown / invalid label",
+        6
+      ],
+      [
+        "Compressed Natural Gas",
+        1
+      ]
+    ]
+  },
+  {
+    "columns": [
+      "model",
+      "linked_rows",
+      "rated_rows",
+      "avg_rating",
+      "rating_rank"
+    ],
+    "rows": [
+      [
+        "Pilot Sport",
+        18,
+        18,
+        4.8,
+        1
+      ],
+      [
+        "CR-V EX",
+        13,
+        13,
+        4.777,
+        2
+      ],
+      [
+        "Pilot EX-L",
+        15,
+        15,
+        4.7,
+        3
+      ],
+      [
+        "CR-V EX-L",
+        17,
+        17,
+        4.694,
+        4
+      ],
+      [
+        "Odyssey EX-L",
+        10,
+        10,
+        4.51,
+        5
+      ],
+      [
+        "CR-V Hybrid Sport",
+        10,
+        10,
+        4.09,
+        6
+      ],
+      [
+        "CR-V Hybrid Sport Touring",
+        12,
+        12,
+        3.808,
+        7
+      ]
+    ]
+  },
+  {
+    "columns": [
+      "linked_rows",
+      "rated_rows",
+      "record_weighted_rating"
+    ],
+    "rows": [
+      [
+        3792,
+        3792,
+        4.573
+      ]
+    ]
+  },
+  {
+    "columns": [
+      "unpriced_rows"
+    ],
+    "rows": [
+      [
+        25
+      ]
+    ]
+  },
+  {
+    "columns": [
+      "missing_mileage_rows"
+    ],
+    "rows": [
+      [
+        200
+      ]
+    ]
+  },
+  {
+    "columns": [
+      "out_of_range_rating_rows"
+    ],
+    "rows": [
+      [
+        0
+      ]
+    ]
+  }
+]
